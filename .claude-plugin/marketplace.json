@@ -1,0 +1,14 @@
+{
+  "name": "listen-downloader",
+  "description": "Claude Code plugin that saves the Listen audio of any Gemini reply as an MP3. Unofficial.",
+  "owner": {
+    "name": "Mohd Majid"
+  },
+  "plugins": [
+    {
+      "name": "listen-downloader",
+      "source": "./",
+      "description": "Claude Code plugin that saves the Listen audio of any Gemini reply as an MP3. Unofficial."
+    }
+  ]
+}

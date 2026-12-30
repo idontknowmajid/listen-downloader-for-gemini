@@ -1,0 +1,11 @@
+{
+  "name": "listen-downloader",
+  "description": "Claude Code plugin that saves the Listen audio of any Gemini reply as an MP3. Unofficial.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Mohd Majid",
+    "url": "https://github.com/idontknowmajid"
+  },
+  "repository": "https://github.com/idontknowmajid/listen-downloader-for-gemini",
+  "license": "MIT"
+}
